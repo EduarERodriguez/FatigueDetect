@@ -109,7 +109,7 @@ namespace FatigueDetect.Presentacion
         private Control ConstruirCamara()
         {
             var tarjeta = new PanelRedondeado { Dock = DockStyle.Fill, Margin = new Padding(6) };
-            var tabla = Tema.TablaFilas(Tema.Tarjeta, 30, 0, 48, 76, 52);
+            var tabla = Tema.TablaFilas(Tema.Tarjeta, 30, 0, 48, 0, 52);
 
             var cabecera = new TableLayoutPanel
             {
@@ -141,6 +141,8 @@ namespace FatigueDetect.Presentacion
             avisoCamara.AccessibleName = "Avisos de cámara";
             tabla.Controls.Add(avisoCamara, 0, 2);
             metricasFaciales = Tema.Etiqueta("", 9, Tema.Texto, Tema.Tarjeta);
+            metricasFaciales.AutoSize = true;
+            tabla.RowStyles[3].SizeType = SizeType.AutoSize;
             tabla.Controls.Add(metricasFaciales, 0, 3);
 
             var botones = new FlowLayoutPanel
@@ -179,12 +181,14 @@ namespace FatigueDetect.Presentacion
         private Control ConstruirAlerta()
         {
             tarjetaAlerta = new PanelRedondeado { Dock = DockStyle.Fill, Margin = new Padding(6) };
-            tablaAlerta = Tema.TablaFilas(Tema.Tarjeta, 36, 55, 20, 42, 15, 22, 8, 22, 22, 22, 22, 0);
+            tablaAlerta = Tema.TablaFilas(Tema.Tarjeta, 36, 55, 20, 0, 15, 22, 8, 22, 22, 22, 22, 0);
 
             alertaTitulo = Tema.Etiqueta("SIN SESIÓN", 13, Tema.TextoSuave, Tema.Tarjeta, FontStyle.Bold);
             alertaMensaje = Tema.Etiqueta("", 10, Tema.Texto, Tema.Tarjeta);
             Label cap1 = Tema.Etiqueta("Tiempo con ojos cerrados", 9, Tema.TextoSuave, Tema.Tarjeta);
             alertaTiempo = Tema.Etiqueta("0.0 s", 26, Tema.Texto, Tema.Tarjeta, FontStyle.Bold);
+            alertaTiempo.AutoSize = true;
+            tablaAlerta.RowStyles[3].SizeType = SizeType.AutoSize;
             barra = new BarraFatiga { Dock = DockStyle.Fill, Margin = new Padding(0, 3, 0, 3) };
             capAlarma = Tema.Etiqueta("", 9, Tema.TextoSuave, Tema.Tarjeta);
             var separador = new Panel { Dock = DockStyle.Fill, BackColor = Tema.Borde, Margin = new Padding(0, 6, 0, 6) };
