@@ -188,6 +188,7 @@ namespace FatigueDetect.Presentacion
             Label cap1 = Tema.Etiqueta("Tiempo con ojos cerrados", 9, Tema.TextoSuave, Tema.Tarjeta);
             alertaTiempo = Tema.Etiqueta("0.0 s", 26, Tema.Texto, Tema.Tarjeta, FontStyle.Bold);
             alertaTiempo.AutoSize = true;
+            alertaTiempo.MinimumSize = new Size(0, alertaTiempo.Font.Height + 12);
             tablaAlerta.RowStyles[3].SizeType = SizeType.AutoSize;
             barra = new BarraFatiga { Dock = DockStyle.Fill, Margin = new Padding(0, 3, 0, 3) };
             capAlarma = Tema.Etiqueta("", 9, Tema.TextoSuave, Tema.Tarjeta);
