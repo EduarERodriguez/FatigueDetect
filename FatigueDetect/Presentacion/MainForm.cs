@@ -110,7 +110,7 @@ namespace FatigueDetect.Presentacion
             var tabla = Tema.TablaFilas(Tema.Lateral, 96, 214, 0, 64);
 
             var marca = Tema.TablaFilas(Tema.Lateral, 56, 22);
-            marca.Controls.Add(Tema.Etiqueta("Sistema de Detección de Fatiga al Volante", 11, Tema.Texto, Tema.Lateral, FontStyle.Bold), 0, 0);
+            marca.Controls.Add(Tema.Etiqueta("Sistema de Detección\nde Fatiga al Volante", 11, Tema.Texto, Tema.Lateral, FontStyle.Bold), 0, 0);
             marca.Controls.Add(Tema.Etiqueta("Seguridad vial inteligente", 8.5f, Tema.TextoSuave, Tema.Lateral), 0, 1);
             tabla.Controls.Add(marca, 0, 0);
 
